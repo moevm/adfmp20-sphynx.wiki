@@ -92,3 +92,5 @@
 
 #### Результат
 Пользователь просматривает информацию о профиле
+
+## [Прототип](https://www.figma.com/file/1oXmWoOKSpxVRsim1uj1nU/Sphinxes-Quests-Android-For-Free-Without-Registration-and-Phone-Number-and-SMS-and-GO-NAHUI?node-id=0%3A1)
